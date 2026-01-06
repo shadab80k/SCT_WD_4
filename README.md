@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![TaskFlow Logo](./public/navbar-icon.png)
-
 **A beautiful, modern task management application to boost your productivity**
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
